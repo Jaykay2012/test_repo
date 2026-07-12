@@ -4,3 +4,6 @@ def random_number():
 def random_name():
     name = ['JJ', 'Sarah', 'Stephanie', 'Justice', 'Richmond']
     return random.choice(name)
+
+print(random_number())
+print(random_name())
