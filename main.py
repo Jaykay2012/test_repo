@@ -1,9 +1,14 @@
 import random
-def random_number():
-    return random.randint(0, 10001)
-def random_name():
-    name = ['JJ', 'Sarah', 'Stephanie', 'Justice', 'Richmond']
-    return random.choice(name)
+class Random:
+    def __init__(self):
+        self.name = ['JJ', 'Sarah', 'Stephanie', 'Justice', 'Richmond']
 
-print(random_number())
-print(random_name())
+    def random_number(self):
+        return random.randint(0, 10001)
+
+    def random_name(self):
+        return random.choice(self.name)
+
+random_obj = Random()
+print(random_obj.random_number())
+print(random_obj.random_name())
